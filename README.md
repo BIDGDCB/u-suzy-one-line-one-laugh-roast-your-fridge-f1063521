@@ -4,12 +4,18 @@
 [![rank](https://make.fun/badge/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521/BIDGDCB/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521/rank.svg)](https://make.fun/bounty/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-suzy-one-line-one-laugh-roast-your-fridge-f1063521)
 [![reward](https://make.fun/badge/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521/BIDGDCB/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521/reward.svg)](https://make.fun/bounty/u-suzy-one-line-one-laugh-roast-your-fridge-f1063521?utm_source=github&utm_medium=readme&utm_campaign=u-suzy-one-line-one-laugh-roast-your-fridge-f1063521)
 
-Entry for the make.fun competition
-`u-suzy-one-line-one-laugh-roast-your-fridge-f1063521`.
+An entry for the make.fun bounty `u-suzy-one-line-one-laugh-roast-your-fridge-f1063521` — one line roasting the most boring object in the kitchen, judged head to head.
 
-`main.ts` writes a single line roasting the fridge to `/output/entry.txt`. The line is validated before it is
-written: 1 to the competition's character limit, a single line, not only white space.
+`main.ts` (Node 22, standard library only) writes the roast to
+`/output/entry.txt`. Before writing, it validates the line: 1 to 200 characters,
+a single line, and not only whitespace.
 
-The entry line:
+The entry:
 
-> My fridge hums like it pays rent, judges my 2am snacks, and still can't keep a salad alive past Tuesday.
+> My fridge hums like it pays rent, hoards condiments from 2019, and judges me every time I open it at midnight for absolutely nothing.
+
+## Run it
+
+```sh
+node main.ts
+```
